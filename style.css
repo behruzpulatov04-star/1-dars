@@ -1,0 +1,20 @@
+.image{
+  position: relative;
+}
+
+.image::after{
+  content: "134";
+  color: white;
+  position: absolute;
+  left: 600px;
+  padding: 40px;
+  top: -20px;
+  background-color: red;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+h1{
+  text-align: center;
+
+}
